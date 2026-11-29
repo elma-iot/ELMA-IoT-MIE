@@ -1,0 +1,167 @@
+{
+  "glb-viewer": {
+    "Package": {
+      "Id": "glb-viewer",
+      "Kind": "viewer",
+      "Name": "3D viewer",
+      "Version": "1.21.21",
+      "MinimumAppVersion": "1.21.21",
+      "FileName": "MIE-GLB-Viewer.dll",
+      "Size": 2123776,
+      "Sha256": "2ce31979792d940e7eb0bcde46ab71036453e18162b2a601a1fe1bac8c8aac77",
+      "FactoryType": "Elma.Mie.ModelViewer.Factory",
+      "Url": "https://github.com/elma-iot/ELMA-IoT-MIE/releases/download/mie-runtime-v1.21.21-dfcbfd4357b46336/MIE-GLB-Viewer.dll"
+    },
+    "Files": null
+  },
+  "theme-studio": {
+    "Package": {
+      "Id": "theme-studio",
+      "Kind": "tool",
+      "Name": "Theme Studio",
+      "Version": "1.20.22",
+      "MinimumAppVersion": "1.20.22",
+      "FileName": "MIE-Theme-Studio.exe",
+      "Size": 2410496,
+      "Sha256": "31a10f185863ec75e23933fc1e327acd04c049bf421f22747668f98153fec014",
+      "FactoryType": null,
+      "Url": "https://github.com/elma-iot/ELMA-IoT-MIE/releases/download/mie-runtime-v1.20.22-54cd654645230a50/MIE-Theme-Studio.exe"
+    },
+    "Files": null
+  },
+  "arcade": {
+    "Package": {
+      "Id": "arcade",
+      "Kind": "arcade",
+      "Name": "Game pack",
+      "Version": "1.20.22",
+      "MinimumAppVersion": "1.20.22",
+      "FileName": "MIE-Arcade-Pack.dll",
+      "Size": 166912,
+      "Sha256": "d789cc8a5a6ac6b7d0f422f89c2feadf4790228b91864a746aa6deba31734cfd",
+      "FactoryType": "MiePortable.ArcadeFactory",
+      "Url": "https://github.com/elma-iot/ELMA-IoT-MIE/releases/download/mie-runtime-v1.20.22-54cd654645230a50/MIE-Arcade-Pack.dll"
+    },
+    "Files": null
+  },
+  "screensaver-demo": {
+    "Package": {
+      "Id": "screensaver-demo",
+      "Kind": "runtime",
+      "Name": "3D Demo screensaver",
+      "Version": "1.20.22",
+      "MinimumAppVersion": "1.20.22",
+      "FileName": "MIE-3D-Demo.scr",
+      "Size": 297472,
+      "Sha256": "a26dfde3b429ed267fad849597703ba0ca93d6fdc6c8766785cf83aee74fc9f7",
+      "FactoryType": null,
+      "Url": "https://github.com/elma-iot/ELMA-IoT-MIE/releases/download/mie-runtime-v1.20.22-54cd654645230a50/MIE-3D-Demo.scr"
+    },
+    "Files": null
+  },
+  "screensaver-storage": {
+    "Package": {
+      "Id": "screensaver-storage",
+      "Kind": "runtime",
+      "Name": "3D Storage screensaver",
+      "Version": "1.20.22",
+      "MinimumAppVersion": "1.20.22",
+      "FileName": "MIE-3D-Storage.scr",
+      "Size": 297472,
+      "Sha256": "50276715cff74b694d9ffdc7876fb1644c431bfdbacc31aa5f3c4b4ac68c638e",
+      "FactoryType": null,
+      "Url": "https://github.com/elma-iot/ELMA-IoT-MIE/releases/download/mie-runtime-v1.20.22-54cd654645230a50/MIE-3D-Storage.scr"
+    },
+    "Files": null
+  },
+  "d3d12": {
+    "Package": {
+      "Id": "d3d12",
+      "Kind": "runtime",
+      "Name": "Direct3D 12 runtime",
+      "Version": "1.21.21",
+      "MinimumAppVersion": "1.21.21",
+      "FileName": "MIE-Direct3D12-x64.zip",
+      "Size": 94499867,
+      "Sha256": "f5a1718327e9dec5cf310b39496769ff781ebba02c764a68035807887e23faf2",
+      "FactoryType": null,
+      "Url": "https://github.com/elma-iot/ELMA-IoT-MIE/releases/download/mie-runtime-v1.21.21-d5ae8226979ea9b3/MIE-Direct3D12-x64.zip"
+    },
+    "Files": {
+      "MIE-StorageD3D12.dll": "77ec5e60eecf93be78197fb633c130599f7d4ed51067463ca39b3abc801701c5",
+      "Storage.hlsl": "6121117e36e580872173090f18d9d30e89afbd045f71da0ae456e41c7f0aa0a1",
+      "Weather.hlsli": "846fe048b96886a2473c6201b7c1d5b34f1781854838cb069ad6d47d99baa8f1",
+      "meshoptimizer-LICENSE.txt": "2c420c79ff65dea863ce1990a173ebd1e6e5778116d498e54738ae5002799509",
+      "Graphics/FSR/amd_fidelityfx_loader_dx12.dll": "e2191d3c0828be45eb8affd4e3ec0378f2293adc345b772a7170edcf3b021ecb",
+      "Graphics/FSR/amd_fidelityfx_upscaler_dx12.dll": "aad4fccccb29084a655f9a4f9f613bd22c8c03fb4a0f8840148cc6543b4ccace",
+      "Graphics/FSR/license.md": "b8933184884f58f13677cc43b7c5bed84bae7e74c6b8829822e5fbdf88ceb6cd",
+      "Graphics/FSR/third-party-notices.md": "24961cc093fd3ae7dc0dce807ab46d5a11912a528a9342ece7874bf667a6cfb6",
+      "Graphics/XeSS/libxess.dll": "251659dd84a3e84de67c886a4186e01f3eca49b00641906fe38bb6b807e5d5b7",
+      "Graphics/XeSS/LICENSE.txt": "784be42c39a4a4d03cf85d88e15e59d75828fca773ce45b8dbfffbd7eaf208df",
+      "Graphics/XeSS/third-party-programs.txt": "e8d8899dbfc4de0e8ca25560be9358e03c1405d7c956d20a1838c3c709b9b51c",
+      "Graphics/SMAA/LICENSE.txt": "2b848b67ba50ac40b53e11cf1ccdaee2a190ca83b4652cba695a5f1ce81f52ae"
+    }
+  },
+  "panorama": {
+    "Package": {
+      "Id": "panorama",
+      "Kind": "runtime",
+      "Name": "Panorama decoder",
+      "Version": "1.20.22",
+      "MinimumAppVersion": "1.20.22",
+      "FileName": "MIE-Panorama-x64.zip",
+      "Size": 12995174,
+      "Sha256": "0e8465dcb307deb86a3be0cd0e257609efe5b6dd930d94e21e1f4e94b5b8b947",
+      "FactoryType": null,
+      "Url": "https://github.com/elma-iot/ELMA-IoT-MIE/releases/download/mie-runtime-v1.20.22-54cd654645230a50/MIE-Panorama-x64.zip"
+    },
+    "Files": {
+      "magick.exe": "34885517926473b8afa00a6a218733d881904ab6866fb2d3ccc4847d94d78358",
+      "policy.xml": "f17f037f6c91c53a3dea4257104e2f1188e4932e295cd8290155e6ff01456073",
+      "LICENSE.txt": "5ffcbc771d4cc2827ca8c4505f6b5b61e0bc1d933e0f41a47eea16ed06db4f90",
+      "NOTICE.txt": "98e69cd8b69b03aeecd68ff112797a2033285442aa80355af07707fc260285c6"
+    }
+  },
+  "storage-weather-audio": {
+    "Package": {
+      "Id": "storage-weather-audio",
+      "Kind": "weather-audio",
+      "Name": "Storage weather audio",
+      "Version": "2.0.0",
+      "MinimumAppVersion": "1.21.21",
+      "FileName": "MIE-Storage-Weather-Audio-2.0.0.zip",
+      "Url": "https://github.com/elma-iot/ELMA-IoT-MIE/releases/download/mie-storage-weather-audio-v2/MIE-Storage-Weather-Audio-2.0.0.zip",
+      "Sha256": "9b4c4532c48fb7926b739af43056a6111852ba12f35006b7e64e4aa1c7e6e588",
+      "Size": 6074435
+    },
+    "Files": null
+  },
+  "screensaver-marine-life": {
+    "Package": {
+      "Id": "screensaver-marine-life",
+      "Kind": "marine-life",
+      "Name": "Screensaver marine life and whale calls",
+      "Version": "2.1.0",
+      "MinimumAppVersion": "1.19.70",
+      "FileName": "MIE-Marine-Life-2.1.0.zip",
+      "Url": "https://github.com/elma-iot/ELMA-IoT-MIE/releases/download/mie-marine-life-v2.1/MIE-Marine-Life-2.1.0.zip",
+      "Sha256": "b769ca137e23a1d005fafc23e42b8863f49612e84db496993c1ad9bb035a8a3c",
+      "Size": 18520476
+    },
+    "Files": null
+  },
+  "weather-stars": {
+    "Package": {
+      "Id": "weather-stars",
+      "Kind": "star-catalog",
+      "Name": "HYG star catalog \u0412\u00b7 Astronomy Nexus",
+      "Version": "4.0.0",
+      "MinimumAppVersion": "1.19.76",
+      "FileName": "hygdata_v40.csv.gz",
+      "Url": "https://raw.githubusercontent.com/astronexus/HYG-Database/c7f7f883fe678cc7680169a50ccd7dcc49b060ce/hyg/CURRENT/hygdata_v40.csv.gz",
+      "Sha256": "8e3ff9e67445e558a759b117910850cff1b1d4d492f45f715c2ee2db3d869bac",
+      "Size": 13636420
+    },
+    "Files": null
+  }
+}
