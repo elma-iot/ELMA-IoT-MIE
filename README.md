@@ -8,7 +8,7 @@
 
 A Windows workspace for equipment records, technical documents, well schematics, and 3D facility views.
 
-[Microsoft Store](https://apps.microsoft.com/detail/9NSZMSQKXH67) · [What's new in 1.21.0](ReleaseNotes-1.21.0.md) · [User guide](UserGuide.txt)
+[Microsoft Store](https://apps.microsoft.com/detail/9NSZMSQKXH67) · [What's new in 1.22.8](ReleaseNotes-1.22.8.md) · [User guide](UserGuide.txt)
 
 </div>
 
