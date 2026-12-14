@@ -19,7 +19,7 @@ A Windows workspace for equipment records, technical documents, well schematics,
 - **Maintenance** links procedures, illustrations, 3D animations and signatures to work on a specific item. Resume an open job from History. Metrics includes waiting time and turnaround.
 - **Shared projects** can upgrade older revisions. Update each participating PC to 1.23.0.0. Sync details show the data processed, upload or download speed, and the remaining publication steps.
 
-[1.25.0 runtime catalog](optional-content/runtime/1.25.0.json) · [1.23.0 runtime catalog](optional-content/runtime/1.23.0.json) · [Language and learning packs](https://github.com/elma-iot/ELMA-IoT-MIE/releases/tag/mie-content-v96)
+[1.25.2 runtime catalog](optional-content/runtime/1.25.2.json) · [1.25.0 runtime catalog](optional-content/runtime/1.25.0.json) · [1.23.0 runtime catalog](optional-content/runtime/1.23.0.json) · [Language and learning packs](https://github.com/elma-iot/ELMA-IoT-MIE/releases/tag/mie-content-v96)
 
 ## One equipment record across teams
 
